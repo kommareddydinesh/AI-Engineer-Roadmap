@@ -571,6 +571,7 @@ flowchart TD
 - [GitHub Actions](https://docs.github.com/en/actions)
 - [MLflow](https://mlflow.org/docs/latest/)
 - [Made With ML](https://madewithml.com/)
+- [Hands-on cost preflight for video generation](https://github.com/shisan12323/zenlee-video-generators-refs/blob/23c706b68a7fe0fe0e973d8c44e2679c6e814c3e/docs/quote-budget-preview.md) — Use a public catalog and Python standard library to compare four synthetic options against a budget before approving a paid request.
 
 **Project Challenges**
 
